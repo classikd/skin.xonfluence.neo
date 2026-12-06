@@ -413,8 +413,8 @@
                     <param name="Size" value="162" />
                     <param name="Texture" value="OSDepg" />
                 </include>
+                <onclick>Dialog.Close(VideoOSD,true)</onclick>
                 <onclick>FullScreen</onclick>
-                <onclick>ActivateWindow(2333)</onclick>
             </control>
             <control type="radiobutton" id="301">
                 <label>209</label>

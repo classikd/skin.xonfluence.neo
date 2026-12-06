@@ -231,7 +231,8 @@
                     <param name="Size" value="73" />
                     <param name="Texture" value="OSDepg" />
                 </include>
-                <onclick>ActivateWindow(2333)</onclick>
+                <onclick>Dialog.Close(VideoOSD,true)</onclick>
+                <onclick>FullScreen</onclick>
                 <visible>!VideoPlayer.Content(LiveTV)</visible>
             </control>
             <control type="radiobutton" id="306">
@@ -434,7 +435,8 @@
                     <param name="Size" value="162" />
                     <param name="Texture" value="OSDepg" />
                 </include>
-                <onclick>ActivateWindow(2333)</onclick>
+                <onclick>Dialog.Close(VideoOSD,true)</onclick>
+                <onclick>FullScreen</onclick>
                 <visible>!VideoPlayer.Content(LiveTV)</visible>
             </control>
 
