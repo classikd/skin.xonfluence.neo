@@ -2149,6 +2149,7 @@
             <include>ButtonCommonValues</include>
             <label>13350</label>
             <onclick>$VAR[PlayList]</onclick>
+            <visible>Player.HasMedia</visible>
             <visible>[Window.IsActive(Videos) + !String.IsEqual(Playlist.Length(video),0)] | [Window.IsActive(Music) + !String.IsEqual(Playlist.Length(music),0)]</visible>
         </control>
     </include>

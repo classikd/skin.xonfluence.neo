@@ -298,6 +298,14 @@
                     <label>19077</label>
                     <visible>Window.IsActive(TVTimers) | Window.IsActive(RadioTimers) | Window.IsActive(TVTimerRules) | Window.IsActive(RadioTimerRules)</visible>
                 </control>
+                <control type="button" id="207">
+                    <description>Settings</description>
+                    <textwidth>352</textwidth>
+                    <include>ButtonCommonValues</include>
+                    <label>31769</label>
+                    <onclick>ActivateWindow(Settings)</onclick>
+                    <visible>String.IsEmpty(Skin.String(EnableFloorAdditionalNav))</visible>
+                </control>
                 <!-- Playback controls -->
                 <include>CommonNowPlaying_Controls</include>
             </control>

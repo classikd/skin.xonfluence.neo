@@ -266,7 +266,7 @@
                     <include>ButtonCommonValues</include>
                     <visible>Container.Content(MusicVideos)</visible>
                 </control>
-                <control type="radiobutton" id="11">
+                <control type="radiobutton" id="17">
                     <description>Unlock Shares</description>
                     <textwidth>255</textwidth>
                     <include>ButtonCommonValues</include>
@@ -284,7 +284,7 @@
                     <align>center</align>
                     <aligny>center</aligny>
                 </control>
-                <control type="togglebutton" id="20">
+                <control type="togglebutton" id="204">
                     <description>Update library</description>
                     <textwidth>352</textwidth>
                     <include>ButtonCommonValues</include>
@@ -295,7 +295,7 @@
                     <alttexturenofocus></alttexturenofocus>
                     <usealttexture>library.isscanningvideo</usealttexture>
                 </control>
-                <control type="button" id="204">
+                <control type="button" id="205">
                     <description>Get more</description>
                     <textwidth>352</textwidth>
                     <include>ButtonCommonValues</include>
@@ -303,7 +303,7 @@
                     <onclick>ActivateWindow(addonbrowser,addons://more/video/,return)</onclick>
                     <visible>Container.Content(addons)</visible>
                 </control>
-				<control type="button" id="205">
+				<control type="button" id="206">
                     <description>Play Random</description>
                     <textwidth>352</textwidth>
                     <include>ButtonCommonValues</include>
@@ -311,6 +311,14 @@
 					<onclick>RunScript(script.playrandomvideos, "$INFO[Container.FolderPath]", "label=$INFO[Container.FolderName]", singlevideo)</onclick>
 					<visible>System.HasAddon(script.playrandomvideos)</visible>
 					<visible>!String.Contains(Container.FolderPath,plugin) + !String.Contains(Container.FolderPath,addons) + !String.Contains(Container.FolderPath,sources)</visible>
+                </control>
+                <control type="button" id="207">
+                    <description>Settings</description>
+                    <textwidth>352</textwidth>
+                    <include>ButtonCommonValues</include>
+                    <label>31769</label>
+                    <onclick>ActivateWindow(Settings)</onclick>
+                    <visible>String.IsEmpty(Skin.String(EnableFloorAdditionalNav))</visible>
                 </control>
                 <include>CommonNowPlaying_Controls</include>
             </control>

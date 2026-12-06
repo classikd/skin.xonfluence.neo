@@ -523,6 +523,14 @@
                     <onleft>ClearProperty(SideBladeOpen)</onleft>
                     <onright>200</onright>
                 </control>
+                <control type="button" id="207">
+                    <description>Settings</description>
+                    <textwidth>352</textwidth>
+                    <include>ButtonCommonValues</include>
+                    <label>31769</label>
+                    <onclick>ActivateWindow(Settings)</onclick>
+                    <visible>String.IsEmpty(Skin.String(EnableFloorAdditionalNav))</visible>
+                </control>
                 <!-- include>CommonNowPlaying_Controls</include -->
             </control>
         </control>
