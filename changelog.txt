@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 0.15
+- Add a Settings button to sideblade when additionnal nav is disabled
+- Move OSD progressbar a little bit higher in simple UI
+- Remove OSD current folder popup, sometimes glitching for some reason
+
 ## Version 0.14
 - Add new home appearance with 2 lines of widgets and no app shortcuts
 - Add new widgets: Watched movies, Random movie Actors, Addons, Random Movies (includes watched)
