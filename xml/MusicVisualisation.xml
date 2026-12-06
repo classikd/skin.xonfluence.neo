@@ -382,7 +382,7 @@
             <!-- Simple OSD -->
             <control type="group">
                 <left>50</left>
-                <top>200r</top>
+                <top>230r</top>
                 <control type="label">
                     <left>0</left>
                     <top>0</top>

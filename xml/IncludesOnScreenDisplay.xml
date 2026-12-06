@@ -1277,7 +1277,7 @@
             <!-- simple ui -->
             <control type="group" id="1">
                 <left>50</left>
-                <top>200r</top>
+                <top>230r</top>
                 <animation effect="slide" end="-218,0" time="0" tween="back" easing="out" condition="Skin.HasSetting(HideArtWorkOSD)" reversible="true">Conditional</animation>
                 <visible>Skin.HasSetting(SimpleModOSD) + Window.IsVisible(VideoOSD) + !Window.IsVisible(2333)</visible>
                 <visible>!VideoPlayer.Content(LiveTV) | [VideoPlayer.Content(LiveTV) + VideoPlayer.HasEpg]</visible>

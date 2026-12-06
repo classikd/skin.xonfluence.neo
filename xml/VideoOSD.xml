@@ -80,9 +80,9 @@
             <depth>DepthOSD+</depth>
             <description>Seek Slider</description>
             <left>200</left>
-            <top>190r</top>
+            <top>230r</top>
             <width>1510</width>
-            <height>30</height>
+            <height>50</height>
             <onup>101</onup>
             <ondown>100</ondown>
             <action>seek</action>
